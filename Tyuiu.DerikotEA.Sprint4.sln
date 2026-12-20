@@ -1,8 +1,59 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DerikotEA.Sprint4.Task1.V21", "Tyuiu.DerikotEA.Sprint4.Task1.V21\Tyuiu.DerikotEA.Sprint4.Task1.V21.csproj", "{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DerikotEA.Sprint4.Task1.V21.Lib", "Tyuiu.DerikotEA.Sprint4.Task1.V21.Lib\Tyuiu.DerikotEA.Sprint4.Task1.V21.Lib.csproj", "{EF2CA058-680D-4952-BE4D-D7771949A6D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DerikotEA.Sprint4.Task1.V21.Test", "Tyuiu.DerikotEA.Sprint4.Task1.V21.Test\Tyuiu.DerikotEA.Sprint4.Task1.V21.Test.csproj", "{80DD155E-9BE1-4476-992E-983B697DFAAF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Debug|x64.Build.0 = Debug|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Debug|x86.Build.0 = Debug|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Release|x64.ActiveCfg = Release|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Release|x64.Build.0 = Release|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Release|x86.ActiveCfg = Release|Any CPU
+		{DF4FA6F7-6EC6-46CA-91A8-80104CA2B50F}.Release|x86.Build.0 = Release|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Debug|x64.Build.0 = Debug|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Debug|x86.Build.0 = Debug|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Release|x64.ActiveCfg = Release|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Release|x64.Build.0 = Release|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Release|x86.ActiveCfg = Release|Any CPU
+		{EF2CA058-680D-4952-BE4D-D7771949A6D5}.Release|x86.Build.0 = Release|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Debug|x64.Build.0 = Debug|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Debug|x86.Build.0 = Debug|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Release|x64.ActiveCfg = Release|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Release|x64.Build.0 = Release|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Release|x86.ActiveCfg = Release|Any CPU
+		{80DD155E-9BE1-4476-992E-983B697DFAAF}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal
